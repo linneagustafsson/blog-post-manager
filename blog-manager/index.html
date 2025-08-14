@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hej bloggiz</title>
+  </head>
+  <body>
+    <header><h1>Bloggen.</h1></header>
+    <form id="postForm">
+      <input type="text" id="title" placeholder="Titel" required />
+      <textarea id="body" placeholder="Innehåll" required></textarea>
+      <input type="text" id="author" placeholder="Författare" required />
+      <button type="submit">Lägg till inlägg</button>
+    </form>
+
+    <select id="sortSelect">
+      <option value="timestamp">Sortera: Nyast först</option>
+      <option value="author">Sortera: Författare A-Ö</option>
+    </select>
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Sök titel eller författare"
+    />
+
+    <div id="postsContainer"></div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
